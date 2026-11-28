@@ -1,132 +1,128 @@
 {
-    "schema" :
-    {
-        "attributes":[
+    "schema": {
+        "attributes": [
             {
-                "name":"id",
-                "type":"int",
-                "length":11,
-                "null":0,
-                "auto_increment":1
+                "name": "id",
+                "type": "int",
+                "length": 11,
+                "null": 0,
+                "auto_increment": 1
             },
             {
-                "name":"id_slider",
-                "type":"int",
-                "length":11,
-                "null":0
+                "name": "id_slider",
+                "type": "int",
+                "length": 11,
+                "null": 0
             },
             {
-                "name":"tipo",
-                "type":"varchar",
-                "length":50,
-                "null":0,
-                "default":""
+                "name": "tipo",
+                "type": "varchar",
+                "length": 50,
+                "null": 0,
+                "default": ""
             },
             {
-                "name":"file",
-                "type":"varchar",
-                "length":255,
-                "null":1,
-                "default":""
+                "name": "file",
+                "type": "varchar",
+                "length": 255,
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"titulo",
-                "type":"varchar",
-                "length":255,
-                "null":1,
-                "default":""
+                "name": "titulo",
+                "type": "varchar",
+                "length": 255,
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"descripcion",
-                "type":"text",
-                "null":1,
-                "default":""
+                "name": "descripcion",
+                "type": "text",
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"url",
-                "type":"varchar",
-                "length":255,
-                "null":1,
-                "default":""
-            },
-             {
-                "name":"fetchpriority",
-                "type":"varchar",
-                "length":50,
-                "null":1,
-                "default":"auto"
+                "name": "url",
+                "type": "varchar",
+                "length": 255,
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"createdAt",
-                "type":"datetime",
-                "null":0
+                "name": "fetchpriority",
+                "type": "varchar",
+                "length": 50,
+                "null": 1,
+                "default": "auto"
             },
             {
-                "name":"updateAt",
-                "type":"datetime",
-                "null":1
+                "name": "createdAt",
+                "type": "datetime",
+                "null": 0
             },
             {
-                "name":"status",
-                "type":"int",
-                "length":1,
-                "null":0
+                "name": "updateAt",
+                "type": "datetime",
+                "null": 1
             },
             {
-                "name":"file_responsive",
-                "type":"varchar",
-                "length":255,
-                "null":1,
-                "default":""
+                "name": "status",
+                "type": "int",
+                "length": 1,
+                "null": 0
             },
             {
-                "name":"code",
-                "type":"text",
-                "null":1,
-                "default":""
+                "name": "file_responsive",
+                "type": "varchar",
+                "length": 255,
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"orden",
-                "type":"int",
-                "length":11,
-                "null":1,
-                "default":0
+                "name": "code",
+                "type": "text",
+                "null": 1,
+                "default": ""
             },
             {
-                "name":"boton_link",
-                "type":"int",
-                "length":11,
-                "null":1,
-                "default":0
+                "name": "orden",
+                "type": "int",
+                "length": 11,
+                "null": 1,
+                "default": 0
             },
             {
-                "name":"fecha_inicio",
-                "type":"date",
-                "null":1,
-                "default":"0000-00-00"
+                "name": "boton_link",
+                "type": "int",
+                "length": 11,
+                "null": 1,
+                "default": 0
             },
             {
-                "name":"fecha_fin",
-                "type":"date",
-                "null":1,
-                "default":"0000-00-00"
+                "name": "fecha_inicio",
+                "type": "date",
+                "null": 1,
+                "default": "0000-00-00"
+            },
+            {
+                "name": "fecha_fin",
+                "type": "date",
+                "null": 1,
+                "default": "0000-00-00"
             }
-
         ],
-        "config":{
-            "primary":"id",
-            "engine":"InnoDB",
-            "keys":
-            {
-                "sliders_sliders" : {
-                    "foreing" : "id",
-                    "local":"id_slider",
-                    "delete":"NO ACTION",
-                    "update":"NO ACTION"
+        "config": {
+            "primary": "id",
+            "engine": "InnoDB",
+            "keys": {
+                "sliders_sliders": {
+                    "foreing": "id",
+                    "local": "id_slider",
+                    "delete": "NO ACTION",
+                    "update": "NO ACTION"
                 }
             }
         }
-    }
-    ,
-    "data":[]
+    },
+    "data": []
 }
