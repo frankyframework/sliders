@@ -5,14 +5,14 @@
         <?php if(!empty($slider['items'])): ?>
             <?php foreach($slider['items'] as $item): ?>
             <?php
-            if(!empty($item['fecha_inicio']) && $item['fecha_inicio'] !='0000-00-00')
+            if(!empty($item['fecha_inicio']))
             {
                 if(strtotime(date('Y-m-d')) < strtotime($item['fecha_inicio']))
                 {
                     continue;
                 }
             }
-            if(!empty($item['fecha_fin']) && $item['fecha_fin'] != '0000-00-00')
+            if(!empty($item['fecha_fin']))
             {
                 if(strtotime(date('Y-m-d')) > strtotime($item['fecha_fin']))
                 {

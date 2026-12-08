@@ -102,13 +102,13 @@
                 "name": "fecha_inicio",
                 "type": "date",
                 "null": 1,
-                "default": "0000-00-00"
+                "default": null
             },
             {
                 "name": "fecha_fin",
                 "type": "date",
                 "null": 1,
-                "default": "0000-00-00"
+                "default": null
             }
         ],
         "config": {
